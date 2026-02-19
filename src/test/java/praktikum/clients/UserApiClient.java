@@ -1,8 +1,8 @@
 package praktikum.clients;
 
 import io.restassured.response.Response;
-import praktikum.models.User;
 import praktikum.models.Credentials;
+import praktikum.models.User;
 
 import static io.restassured.RestAssured.given;
 
